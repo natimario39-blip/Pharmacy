@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<widget id="com.danaitglow.pharmacy" version="1.1.0" xmlns="http://www.w3.org/ns/widgets" xmlns:cdv="http://cordova.apache.org/ns/1.0">
+    <name>Danait Glow</name>
+    <description>Danait Glow pharmacy: sales, stock, expiry dates, expenses and reports</description>
+    <author>Danait Glow</author>
+    <content src="index.html" />
+    <access origin="*" />
+    <allow-intent href="http://*/*" />
+    <allow-intent href="https://*/*" />
+    <icon src="res/icon.png" />
+    <preference name="AndroidWindowSplashScreenBackground" value="#A63DFF" />
+    <preference name="BackgroundColor" value="0xffa63dff" />
+    <preference name="android-minSdkVersion" value="24" />
+</widget>
